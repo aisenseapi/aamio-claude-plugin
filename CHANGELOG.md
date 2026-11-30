@@ -4,6 +4,12 @@ Dates are the day the version was committed; this project tags on release and
 the two are the same day. Every entry says what changed for somebody using it,
 not what moved in the source.
 
+## 0.7.52 - 2026-11-30
+
+- The skill counts twenty-five local tools, with `aamio_scope_card`. The command surface names aamio 0.7.5,
+  aamio-php 0.4.5, the Node runtime 0.8.5, QRcast 0.4.0 and Earshot 0.6.0, with the commands that sign, show and
+  play a scope's card. The manifests say 0.7.52, the version of the service and of the skill copy.
+
 ## 0.7.49 - 2026-11-27
 
 - The skill says that a new home is a separate identity, and that a home in use is refused with `home_in_use`.
