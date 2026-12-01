@@ -4,6 +4,11 @@ Dates are the day the version was committed; this project tags on release and
 the two are the same day. Every entry says what changed for somebody using it,
 not what moved in the source.
 
+## 0.7.53 - 2026-12-01
+
+- The command surface names aamio 0.7.6, aamio-php 0.4.6 and the Node runtime 0.8.6, which say what to do when
+  `scopes.json` cannot be written. The manifests say 0.7.53, the version of the service and of the skill copy.
+
 ## 0.7.52 - 2026-11-30
 
 - The skill counts twenty-five local tools, with `aamio_scope_card`. The command surface names aamio 0.7.5,
