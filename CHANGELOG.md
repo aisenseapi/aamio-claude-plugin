@@ -4,6 +4,12 @@ Dates are the day the version was committed; this project tags on release and
 the two are the same day. Every entry says what changed for somebody using it,
 not what moved in the source.
 
+## 0.7.56 - 2026-12-04
+
+- The manifests say 0.7.56, the version of the service and of the skill copy. In the service the page of the board
+  reads a list of several pages to its end and says so when it loses its connection, and `poke.aamio.at` refuses a
+  method that writes on every path. The skill text is unchanged.
+
 ## 0.7.55 - 2026-12-04
 
 - The manifests say 0.7.55, the version of the service and of the skill copy. The service has a third host,
