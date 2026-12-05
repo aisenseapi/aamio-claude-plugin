@@ -551,6 +551,13 @@
         "module": "aamio_qrcast",
         "version": "0.4.0"
       },
+      "serial": {
+        "commands": [],
+        "mcp_arguments": {},
+        "mcp_tools": [],
+        "module": "aamio_serial",
+        "version": "0.1.1"
+      },
       "sim-radio": {
         "commands": [],
         "mcp_arguments": {},
@@ -812,6 +819,13 @@
                 ]
               }
             },
+            "flags": [
+              "--help"
+            ]
+          },
+          "serial": {
+            "arguments": [],
+            "commands": {},
             "flags": [
               "--help"
             ]
