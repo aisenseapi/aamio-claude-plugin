@@ -1,7 +1,7 @@
 {
   "describes": {
     "aamio-php": "0.4.6",
-    "aamio-python": "0.7.6"
+    "aamio-python": "0.7.7"
   },
   "node": {
     "commands": {
@@ -933,6 +933,20 @@
               "--help"
             ]
           },
+          "watch": {
+            "arguments": [],
+            "commands": {},
+            "flags": [
+              "--after",
+              "--help",
+              "--kind",
+              "--lang",
+              "--min-work-bits",
+              "--open",
+              "--scope",
+              "--wait"
+            ]
+          },
           "withdraw": {
             "arguments": [
               "post"
@@ -1319,6 +1333,11 @@
         "ttl"
       ],
       "aamio_board_tags": [],
+      "aamio_board_watch": [
+        "after",
+        "places",
+        "wait"
+      ],
       "aamio_board_withdraw": [
         "post"
       ],
@@ -1411,6 +1430,7 @@
       "aamio_board_find",
       "aamio_board_post",
       "aamio_board_tags",
+      "aamio_board_watch",
       "aamio_board_withdraw",
       "aamio_channels",
       "aamio_close_channel",

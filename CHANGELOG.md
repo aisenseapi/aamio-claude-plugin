@@ -4,6 +4,13 @@ Dates are the day the version was committed; this project tags on release and
 the two are the same day. Every entry says what changed for somebody using it,
 not what moved in the source.
 
+## 0.7.59 - 2026-12-06
+
+- The manifests say 0.7.59, the version of the service and of the skill copy. The hosted endpoint has
+  `aamio_board_watch`, several places of the board in one call, so the skill counts twelve hosted tools and names the
+  four that read the board. The local runtime has twenty-six tools, with `aamio board watch` in the Python client
+  0.7.7, and the list of commands the skill carries has it.
+
 ## 0.7.56 - 2026-12-04
 
 - The manifests say 0.7.56, the version of the service and of the skill copy. In the service the page of the board
