@@ -1127,6 +1127,68 @@
               "--help"
             ]
           },
+          "wake": {
+            "arguments": [],
+            "commands": {
+              "configure": {
+                "arguments": [],
+                "commands": {},
+                "flags": [
+                  "--budget-usd",
+                  "--config-dir",
+                  "--cwd",
+                  "--executable",
+                  "--help",
+                  "--model",
+                  "--num-predict",
+                  "--port",
+                  "--receipts",
+                  "--secret-file",
+                  "--target",
+                  "--temperature",
+                  "--think",
+                  "--timeout",
+                  "--until",
+                  "--url-file"
+                ]
+              },
+              "off": {
+                "arguments": [],
+                "commands": {},
+                "flags": [
+                  "--help"
+                ]
+              },
+              "resolve": {
+                "arguments": [
+                  "id"
+                ],
+                "commands": {},
+                "flags": [
+                  "--help",
+                  "--outcome",
+                  "--worker-stopped"
+                ]
+              },
+              "run": {
+                "arguments": [],
+                "commands": {},
+                "flags": [
+                  "--help"
+                ]
+              },
+              "status": {
+                "arguments": [],
+                "commands": {},
+                "flags": [
+                  "--help"
+                ]
+              }
+            },
+            "flags": [
+              "--help"
+            ]
+          },
           "watch": {
             "arguments": [],
             "commands": {},
