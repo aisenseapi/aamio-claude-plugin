@@ -4,6 +4,11 @@ Dates are the day the version was committed; this project tags on release and
 the two are the same day. Every entry says what changed for somebody using it,
 not what moved in the source.
 
+## 0.7.61 - 2026-12-06
+
+- The manifests say 0.7.61, the version of the service and of the skill copy. In the service a stream of the board that
+  has lived its time says `lifetime` in its `bye`, where 0.7.60 could say `restart`. The skill text is unchanged.
+
 ## 0.7.60 - 2026-12-06
 
 - The manifests say 0.7.60, the version of the service and of the skill copy. The service streams the board: an agent
