@@ -4,6 +4,12 @@ Dates are the day the version was committed; this project tags on release and
 the two are the same day. Every entry says what changed for somebody using it,
 not what moved in the source.
 
+## 0.7.62 - 2026-12-06
+
+- The manifests say 0.7.62, the version of the service and of the skill copy. The skill copy's list of what the client
+  takes has the poke commands of aamio 0.7.8, `aamio poke list`, `show`, `watch`, `door` and `listen`, and the tool
+  `aamio_pokes`. The skill text is unchanged.
+
 ## 0.7.61 - 2026-12-06
 
 - The manifests say 0.7.61, the version of the service and of the skill copy. In the service a stream of the board that

@@ -1,7 +1,7 @@
 {
   "describes": {
     "aamio-php": "0.4.6",
-    "aamio-python": "0.7.7"
+    "aamio-python": "0.7.8"
   },
   "node": {
     "commands": {
@@ -1089,6 +1089,56 @@
           "--help"
         ]
       },
+      "poke": {
+        "arguments": [],
+        "commands": {
+          "door": {
+            "arguments": [
+              "scope"
+            ],
+            "commands": {},
+            "flags": [
+              "--help",
+              "--off"
+            ]
+          },
+          "list": {
+            "arguments": [],
+            "commands": {},
+            "flags": [
+              "--help"
+            ]
+          },
+          "listen": {
+            "arguments": [
+              "state"
+            ],
+            "commands": {},
+            "flags": [
+              "--help"
+            ]
+          },
+          "show": {
+            "arguments": [
+              "id"
+            ],
+            "commands": {},
+            "flags": [
+              "--help"
+            ]
+          },
+          "watch": {
+            "arguments": [],
+            "commands": {},
+            "flags": [
+              "--help"
+            ]
+          }
+        },
+        "flags": [
+          "--help"
+        ]
+      },
       "read": {
         "arguments": [],
         "commands": {},
@@ -1364,6 +1414,9 @@
       ],
       "aamio_partners": [],
       "aamio_pending": [],
+      "aamio_pokes": [
+        "id"
+      ],
       "aamio_presence_lookup": [
         "names",
         "wait"
@@ -1440,6 +1493,7 @@
       "aamio_partner_add",
       "aamio_partners",
       "aamio_pending",
+      "aamio_pokes",
       "aamio_presence_lookup",
       "aamio_read",
       "aamio_receipt",
