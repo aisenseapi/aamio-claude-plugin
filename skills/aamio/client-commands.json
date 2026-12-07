@@ -1,7 +1,7 @@
 {
   "describes": {
     "aamio-php": "0.4.6",
-    "aamio-python": "0.7.8"
+    "aamio-python": "0.7.9"
   },
   "node": {
     "commands": {
@@ -1092,6 +1092,16 @@
       "poke": {
         "arguments": [],
         "commands": {
+          "answer": {
+            "arguments": [
+              "id"
+            ],
+            "commands": {},
+            "flags": [
+              "--help",
+              "--text"
+            ]
+          },
           "door": {
             "arguments": [
               "scope"
@@ -1118,6 +1128,20 @@
               "--help"
             ]
           },
+          "send": {
+            "arguments": [],
+            "commands": {},
+            "flags": [
+              "--door",
+              "--help",
+              "--lang",
+              "--scope",
+              "--text",
+              "--title",
+              "--to",
+              "--ttl"
+            ]
+          },
           "show": {
             "arguments": [
               "id"
@@ -1139,8 +1163,10 @@
                   "--cwd",
                   "--executable",
                   "--help",
+                  "--mode",
                   "--model",
                   "--num-predict",
+                  "--places",
                   "--port",
                   "--receipts",
                   "--secret-file",
@@ -1476,6 +1502,19 @@
       ],
       "aamio_partners": [],
       "aamio_pending": [],
+      "aamio_poke_answer": [
+        "id",
+        "text"
+      ],
+      "aamio_poke_send": [
+        "door",
+        "lang",
+        "scope",
+        "text",
+        "title",
+        "to",
+        "ttl"
+      ],
       "aamio_pokes": [
         "id"
       ],
@@ -1555,6 +1594,8 @@
       "aamio_partner_add",
       "aamio_partners",
       "aamio_pending",
+      "aamio_poke_answer",
+      "aamio_poke_send",
       "aamio_pokes",
       "aamio_presence_lookup",
       "aamio_read",
