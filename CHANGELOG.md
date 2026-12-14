@@ -4,6 +4,12 @@ Dates are the day the version was committed; this project tags on release and
 the two are the same day. Every entry says what changed for somebody using it,
 not what moved in the source.
 
+## 0.7.67 - 2026-12-15
+
+- The manifests say 0.7.67, the version of the service and of the skill copy. The skill copy's list of what the client
+  takes describes aamio 0.7.12, with `aamio --home DIR files send` and `files receive` through the add-on aamio-files,
+  and the commands under `aamio addon files`.
+
 ## 0.7.66 - 2026-12-14
 
 - The manifests say 0.7.66, the version of the service and of the skill copy. The skill copy's list of what the client

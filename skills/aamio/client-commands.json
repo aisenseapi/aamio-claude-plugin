@@ -1,7 +1,7 @@
 {
   "describes": {
     "aamio-php": "0.4.9",
-    "aamio-python": "0.7.11"
+    "aamio-python": "0.7.12"
   },
   "node": {
     "commands": {
@@ -649,6 +649,24 @@
         "module": "aamio_earshot_link",
         "version": "0.1.0"
       },
+      "files": {
+        "commands": [
+          "inspect",
+          "offer",
+          "pack",
+          "save"
+        ],
+        "mcp_arguments": {
+          "aamio_addon_files_inspect": [
+            "offer"
+          ]
+        },
+        "mcp_tools": [
+          "aamio_addon_files_inspect"
+        ],
+        "module": "aamio_files",
+        "version": "0.4.3"
+      },
       "lan": {
         "commands": [],
         "mcp_arguments": {},
@@ -936,6 +954,53 @@
               "--help"
             ]
           },
+          "files": {
+            "arguments": [],
+            "commands": {
+              "inspect": {
+                "arguments": [
+                  "offer"
+                ],
+                "commands": {},
+                "flags": [
+                  "--help"
+                ]
+              },
+              "offer": {
+                "arguments": [
+                  "path"
+                ],
+                "commands": {},
+                "flags": [
+                  "--help"
+                ]
+              },
+              "pack": {
+                "arguments": [
+                  "offer",
+                  "path"
+                ],
+                "commands": {},
+                "flags": [
+                  "--help"
+                ]
+              },
+              "save": {
+                "arguments": [
+                  "directory",
+                  "offer",
+                  "packet"
+                ],
+                "commands": {},
+                "flags": [
+                  "--help"
+                ]
+              }
+            },
+            "flags": [
+              "--help"
+            ]
+          },
           "lan": {
             "arguments": [],
             "commands": {},
@@ -1195,6 +1260,43 @@
         "commands": {},
         "flags": [
           "--help"
+        ]
+      },
+      "files": {
+        "arguments": [],
+        "commands": {
+          "receive": {
+            "arguments": [
+              "directory",
+              "partner"
+            ],
+            "commands": {},
+            "flags": [
+              "--accept-if",
+              "--handover-to",
+              "--help",
+              "--open-channel",
+              "--ttl"
+            ]
+          },
+          "send": {
+            "arguments": [
+              "file",
+              "partner"
+            ],
+            "commands": {},
+            "flags": [
+              "--help",
+              "--max-seconds",
+              "--reply-to"
+            ]
+          }
+        },
+        "flags": [
+          "--channel",
+          "--help",
+          "--log",
+          "--timeout"
         ]
       },
       "init": {
