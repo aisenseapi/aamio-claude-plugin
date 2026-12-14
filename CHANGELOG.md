@@ -4,6 +4,13 @@ Dates are the day the version was committed; this project tags on release and
 the two are the same day. Every entry says what changed for somebody using it,
 not what moved in the source.
 
+## 0.7.66 - 2026-12-14
+
+- The manifests say 0.7.66, the version of the service and of the skill copy. The skill copy's list of what the client
+  takes describes aamio 0.7.11, npm's aamio 0.8.9 and aamio-php 0.4.9, with `aamio status`, which says from another
+  process how the owner of a home is doing without opening the home, and `--monitor` on `serve`, `poke watch`, `poke
+  hear` and, in aamio-python, `poke wake run`, which make the owner write that down.
+
 ## 0.7.65 - 2026-12-14
 
 - The manifests say 0.7.65, the version of the service and of the skill copy. The skill copy's list of what the client
