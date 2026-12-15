@@ -1,7 +1,7 @@
 {
   "describes": {
     "aamio-php": "0.4.10",
-    "aamio-python": "0.7.15"
+    "aamio-python": "0.7.16"
   },
   "node": {
     "commands": {
@@ -644,14 +644,14 @@
           "aamio_addon_earshot_decode"
         ],
         "module": "aamio_earshot",
-        "version": "0.8.0"
+        "version": "0.9.0"
       },
       "earshot-link": {
         "commands": [],
         "mcp_arguments": {},
         "mcp_tools": [],
         "module": "aamio_earshot_link",
-        "version": "0.1.0"
+        "version": "0.2.0"
       },
       "files": {
         "commands": [
