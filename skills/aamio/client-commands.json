@@ -608,6 +608,7 @@
           "aamio_addon_earshot_broadcast": [
             "address",
             "engine",
+            "method",
             "mode",
             "name",
             "out",
@@ -617,6 +618,7 @@
           ],
           "aamio_addon_earshot_broadcast_signed": [
             "card",
+            "method",
             "mode",
             "out",
             "proof",
@@ -625,10 +627,12 @@
           "aamio_addon_earshot_decode": [
             "engine",
             "file",
+            "method",
             "mode"
           ],
           "aamio_addon_earshot_listen": [
             "engine",
+            "method",
             "mode",
             "seconds"
           ]
@@ -640,7 +644,7 @@
           "aamio_addon_earshot_decode"
         ],
         "module": "aamio_earshot",
-        "version": "0.7.0"
+        "version": "0.8.0"
       },
       "earshot-link": {
         "commands": [],
@@ -878,6 +882,7 @@
                   "--engine",
                   "--help",
                   "--key",
+                  "--method",
                   "--mode",
                   "--name",
                   "--out",
@@ -894,6 +899,7 @@
                 "commands": {},
                 "flags": [
                   "--help",
+                  "--method",
                   "--mode",
                   "--out",
                   "--repeat"
@@ -920,6 +926,7 @@
                 "flags": [
                   "--engine",
                   "--help",
+                  "--method",
                   "--mode"
                 ]
               },
@@ -929,6 +936,7 @@
                 "flags": [
                   "--engine",
                   "--help",
+                  "--method",
                   "--mode",
                   "--seconds"
                 ]
