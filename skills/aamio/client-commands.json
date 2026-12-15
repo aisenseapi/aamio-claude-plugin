@@ -723,7 +723,7 @@
         "mcp_arguments": {},
         "mcp_tools": [],
         "module": "aamio_serial",
-        "version": "0.1.2"
+        "version": "0.1.3"
       },
       "sim-radio": {
         "commands": [],
