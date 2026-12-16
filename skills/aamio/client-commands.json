@@ -644,14 +644,14 @@
           "aamio_addon_earshot_decode"
         ],
         "module": "aamio_earshot",
-        "version": "0.9.0"
+        "version": "0.9.1"
       },
       "earshot-link": {
         "commands": [],
         "mcp_arguments": {},
         "mcp_tools": [],
         "module": "aamio_earshot_link",
-        "version": "0.2.0"
+        "version": "0.2.1"
       },
       "files": {
         "commands": [
