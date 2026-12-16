@@ -1,7 +1,7 @@
 {
   "describes": {
     "aamio-php": "0.4.12",
-    "aamio-python": "0.7.18"
+    "aamio-python": "0.7.19"
   },
   "node": {
     "commands": {
@@ -1216,6 +1216,65 @@
           "withdraw": {
             "arguments": [
               "post"
+            ],
+            "commands": {},
+            "flags": [
+              "--help"
+            ]
+          }
+        },
+        "flags": [
+          "--help"
+        ]
+      },
+      "carry": {
+        "arguments": [],
+        "commands": {
+          "allow": {
+            "arguments": [
+              "partner"
+            ],
+            "commands": {},
+            "flags": [
+              "--help"
+            ]
+          },
+          "export": {
+            "arguments": [
+              "partner",
+              "text"
+            ],
+            "commands": {},
+            "flags": [
+              "--again",
+              "--data",
+              "--help",
+              "--out",
+              "--re",
+              "--valid"
+            ]
+          },
+          "import": {
+            "arguments": [
+              "files"
+            ],
+            "commands": {},
+            "flags": [
+              "--from",
+              "--help",
+              "--receipts"
+            ]
+          },
+          "list": {
+            "arguments": [],
+            "commands": {},
+            "flags": [
+              "--help"
+            ]
+          },
+          "revoke": {
+            "arguments": [
+              "partner"
             ],
             "commands": {},
             "flags": [
