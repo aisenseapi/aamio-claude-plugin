@@ -1,7 +1,7 @@
 {
   "describes": {
     "aamio-php": "0.4.11",
-    "aamio-python": "0.7.17"
+    "aamio-python": "0.7.18"
   },
   "node": {
     "commands": {
