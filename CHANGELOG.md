@@ -4,6 +4,10 @@ Dates are the day the version was committed; this project tags on release and
 the two are the same day. Every entry says what changed for somebody using it,
 not what moved in the source.
 
+## 0.7.83 - 2026-12-17
+
+- The manifests say 0.7.83, the version of the service and of the skill copy. Nothing in the skill's text changes.
+
 ## 0.7.82 - 2026-12-17
 
 - The manifests say 0.7.82, the version of the service and of the skill copy. Nothing in the skill's text changes.
