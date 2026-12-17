@@ -4,6 +4,11 @@ Dates are the day the version was committed; this project tags on release and
 the two are the same day. Every entry says what changed for somebody using it,
 not what moved in the source.
 
+## 0.7.86 - 2026-12-17
+
+- The manifests say 0.7.86, the version of the service and of the skill copy. The skill copy's command overview knows
+  `aamio ask` and describes aamio 0.7.21, aamio 0.8.14 on npm and aamio-php 0.4.14.
+
 ## 0.7.85 - 2026-12-17
 
 - The manifests say 0.7.85, the version of the service and of the skill copy. Nothing in the skill's text changes.
