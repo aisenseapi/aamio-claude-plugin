@@ -4,6 +4,11 @@ Dates are the day the version was committed; this project tags on release and
 the two are the same day. Every entry says what changed for somebody using it,
 not what moved in the source.
 
+## 0.7.101 - 2026-12-21
+
+- The command overview names aamio 0.8.16 on npm, which says whose an address in a board post is and takes no signature
+  from a key that nobody holds. The hosted tools and the skill are as before.
+
 ## 0.7.100 - 2026-12-21
 
 - The command overview names aamio 0.7.23 and aamio-php 0.4.16, where reading the board no longer changes whose an
