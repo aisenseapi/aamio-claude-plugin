@@ -679,7 +679,7 @@
           "aamio_addon_files_inspect"
         ],
         "module": "aamio_files",
-        "version": "0.4.4"
+        "version": "0.5.0"
       },
       "lan": {
         "commands": [],
@@ -1354,6 +1354,15 @@
       "files": {
         "arguments": [],
         "commands": {
+          "list": {
+            "arguments": [
+              "partner"
+            ],
+            "commands": {},
+            "flags": [
+              "--help"
+            ]
+          },
           "receive": {
             "arguments": [
               "directory",
@@ -1362,10 +1371,29 @@
             "commands": {},
             "flags": [
               "--accept-if",
+              "--allow",
+              "--allow-storage",
+              "--big-files-storage",
               "--handover-to",
               "--help",
+              "--max-bytes",
               "--open-channel",
-              "--ttl"
+              "--ttl",
+              "--v2"
+            ]
+          },
+          "resume": {
+            "arguments": [
+              "file",
+              "id",
+              "partner"
+            ],
+            "commands": {},
+            "flags": [
+              "--help",
+              "--max-seconds",
+              "--pause-after",
+              "--single-attempt"
             ]
           },
           "send": {
@@ -1375,9 +1403,42 @@
             ],
             "commands": {},
             "flags": [
+              "--allow-storage",
+              "--big-files-storage",
+              "--chunk",
               "--help",
               "--max-seconds",
-              "--reply-to"
+              "--pause-after",
+              "--reply-to",
+              "--single-attempt",
+              "--v2"
+            ]
+          },
+          "status": {
+            "arguments": [
+              "id",
+              "partner"
+            ],
+            "commands": {},
+            "flags": [
+              "--help"
+            ]
+          },
+          "sync": {
+            "arguments": [
+              "directory",
+              "partner"
+            ],
+            "commands": {},
+            "flags": [
+              "--apply",
+              "--chunk",
+              "--dry-run",
+              "--help",
+              "--max-seconds",
+              "--plan-sha256",
+              "--select",
+              "--single-attempt"
             ]
           }
         },

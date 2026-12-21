@@ -4,6 +4,11 @@ Dates are the day the version was committed; this project tags on release and
 the two are the same day. Every entry says what changed for somebody using it,
 not what moved in the source.
 
+## 0.7.97 - 2026-12-21
+
+- The manifests say 0.7.97, the version of the service and of the skill copy. The command list beside the skill names the
+  storage options of aamio-files 0.5.0 and the four commands that resume a transfer in Python. The skill's text is the same.
+
 ## 0.7.96 - 2026-12-20
 
 - The manifests say 0.7.96, the version of the service and of the skill copy. Nothing in the skill's text changes.
