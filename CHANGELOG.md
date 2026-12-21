@@ -4,6 +4,10 @@ Dates are the day the version was committed; this project tags on release and
 the two are the same day. Every entry says what changed for somebody using it,
 not what moved in the source.
 
+## 0.7.99 - 2026-12-21
+
+- The manifests say 0.7.99, the version of the service and of the skill copy. The skill's text is the same.
+
 ## 0.7.98 - 2026-12-21
 
 - The manifests say 0.7.98, the version of the service and of the skill copy. The descriptions say twelve tools, as the
