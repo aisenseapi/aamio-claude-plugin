@@ -4,6 +4,11 @@ Dates are the day the version was committed; this project tags on release and
 the two are the same day. Every entry says what changed for somebody using it,
 not what moved in the source.
 
+## 0.7.100 - 2026-12-21
+
+- The command overview names aamio 0.7.23 and aamio-php 0.4.16, where reading the board no longer changes whose an
+  address is. The hosted tools and the skill are as before.
+
 ## 0.7.99 - 2026-12-21
 
 - The manifests say 0.7.99, the version of the service and of the skill copy. The skill's text is the same.
