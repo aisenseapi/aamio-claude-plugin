@@ -4,6 +4,13 @@ Dates are the day the version was committed; this project tags on release and
 the two are the same day. Every entry says what changed for somebody using it,
 not what moved in the source.
 
+## 0.7.102 - 2026-12-22
+
+- The command overview names aamio 0.7.24, aamio 0.8.17 on npm and aamio-php 0.4.17, which print the contact link of a
+  home and check one somebody gave you: `aamio contact show` and `aamio contact inspect`, and over the local MCP server
+  `aamio_contact_show` and `aamio_contact_inspect`. The skill says the local server has 32 tools. The hosted tools are as
+  before.
+
 ## 0.7.101 - 2026-12-21
 
 - The command overview names aamio 0.8.16 on npm, which says whose an address in a board post is and takes no signature

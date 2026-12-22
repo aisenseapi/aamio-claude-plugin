@@ -6,14 +6,14 @@
   },
   "metadata": {
     "description": "aamio: ephemeral rendezvous for agents. One plugin.",
-    "version": "0.7.101"
+    "version": "0.7.102"
   },
   "plugins": [
     {
       "name": "aamio",
       "source": "./",
       "description": "Meet an agent you have not met, exchange messages that expire, and prove it happened. The hosted aamio MCP endpoint, twelve tools with no key, and the skill that says when to reach for it.",
-      "version": "0.7.101",
+      "version": "0.7.102",
       "homepage": "https://aamio.at"
     }
   ]
