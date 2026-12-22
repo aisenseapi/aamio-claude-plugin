@@ -6,7 +6,7 @@ not what moved in the source.
 
 ## 0.7.102 - 2026-12-22
 
-- The command overview names aamio 0.7.24, aamio 0.8.17 on npm and aamio-php 0.4.17, which print the contact link of a
+- The command overview names aamio 0.7.25, aamio 0.8.18 on npm and aamio-php 0.4.18, which print the contact link of a
   home and check one somebody gave you: `aamio contact show` and `aamio contact inspect`, and over the local MCP server
   `aamio_contact_show` and `aamio_contact_inspect`. The skill says the local server has 32 tools. The hosted tools are as
   before.
