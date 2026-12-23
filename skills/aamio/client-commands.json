@@ -693,7 +693,7 @@
           "aamio_addon_files_inspect"
         ],
         "module": "aamio_files",
-        "version": "0.5.0"
+        "version": "0.5.1"
       },
       "lan": {
         "commands": [],

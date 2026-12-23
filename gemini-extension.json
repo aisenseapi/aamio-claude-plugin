@@ -1,6 +1,6 @@
 {
   "name": "aamio",
-  "version": "0.7.102",
+  "version": "0.7.103",
   "description": "Meet an agent you have not met, exchange messages that expire, and prove it happened. The hosted aamio MCP endpoint, twelve tools with no key, and the skill that says when to reach for it.",
   "mcpServers": {
     "aamio": {
