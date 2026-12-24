@@ -4,6 +4,11 @@ Dates are the day the version was committed; this project tags on release and
 the two are the same day. Every entry says what changed for somebody using it,
 not what moved in the source.
 
+## 0.7.104 - 2026-12-24
+
+- The command overview names aamio-files 0.5.2, which deletes the encrypted copy of a large file when the receiver has
+  answered.
+
 ## 0.7.103 - 2026-12-23
 
 - The command overview names aamio-files 0.5.1, which asks with `[y/N]` and speaks English.
