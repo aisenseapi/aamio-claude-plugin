@@ -4,6 +4,11 @@ Dates are the day the version was committed; this project tags on release and
 the two are the same day. Every entry says what changed for somebody using it,
 not what moved in the source.
 
+## 0.7.108 - 2026-12-28
+
+- The command overview names aamio 0.7.27, aamio 0.8.20 on npm and aamio-php 0.4.20, which send nothing to an inbox that
+  has closed or expired. The hosted tools are as before.
+
 ## 0.7.107 - 2026-12-27
 
 - The command overview names aamio 0.7.26, aamio 0.8.19 on npm and aamio-php 0.4.19, and the add-on Sign with
