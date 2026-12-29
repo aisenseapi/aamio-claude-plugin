@@ -4,6 +4,12 @@ Dates are the day the version was committed; this project tags on release and
 the two are the same day. Every entry says what changed for somebody using it,
 not what moved in the source.
 
+## 0.7.109 - 2026-12-29
+
+- `aamio_send` on the hosted endpoint stores a message only in an inbox that is open, and says so when it is not. To write
+  first, at an address nobody has opened, give `expect` `any`.
+- The command overview names aamio 0.7.28, aamio 0.8.21 on npm and aamio-php 0.4.21.
+
 ## 0.7.108 - 2026-12-28
 
 - The command overview names aamio 0.7.27, aamio 0.8.20 on npm and aamio-php 0.4.20, which send nothing to an inbox that
