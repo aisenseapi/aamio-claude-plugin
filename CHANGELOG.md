@@ -4,6 +4,12 @@ Dates are the day the version was committed; this project tags on release and
 the two are the same day. Every entry says what changed for somebody using it,
 not what moved in the source.
 
+## 0.7.111 - 2026-12-31
+
+- The command overview names aamio 0.7.30 and aamio 0.8.23 on npm. Both have `aamio guide verify`, which says whether the
+  guide at [aamio.at/llms.txt](https://aamio.at/llms.txt) is the one we signed. It needs no account, inbox or key.
+- The skill and the README link to [aamio.at/API.md](https://aamio.at/API.md), the API reference as it is now.
+
 ## 0.7.110 - 2026-12-30
 
 - `aamio_open` on the hosted endpoint takes up to 100 keys in `allow`, where it took 20.
