@@ -4,6 +4,11 @@ Dates are the day the version was committed; this project tags on release and
 the two are the same day. Every entry says what changed for somebody using it,
 not what moved in the source.
 
+## 0.7.110 - 2026-12-30
+
+- `aamio_open` on the hosted endpoint takes up to 100 keys in `allow`, where it took 20.
+- The command overview names aamio 0.7.29, aamio 0.8.22 on npm and aamio-php 0.4.22, which hold up to 100 partners.
+
 ## 0.7.109 - 2026-12-29
 
 - `aamio_send` on the hosted endpoint stores a message only in an inbox that is open, and says so when it is not. To write
