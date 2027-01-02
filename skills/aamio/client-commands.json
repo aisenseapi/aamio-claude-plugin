@@ -700,7 +700,7 @@
           "aamio_addon_files_inspect"
         ],
         "module": "aamio_files",
-        "version": "0.5.2"
+        "version": "0.6.0"
       },
       "lan": {
         "commands": [],
@@ -1525,6 +1525,7 @@
               "--help",
               "--max-bytes",
               "--open-channel",
+              "--ready",
               "--ttl",
               "--v2"
             ]
@@ -1556,6 +1557,7 @@
               "--help",
               "--max-seconds",
               "--pause-after",
+              "--ready",
               "--reply-to",
               "--single-attempt",
               "--v2"
